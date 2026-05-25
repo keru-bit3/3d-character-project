@@ -1,0 +1,22 @@
+# Unity
+Library/
+obj/
+Temp/
+Build/
+*.csproj
+*.sln
+*.unityproj
+*.userprefs
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Project
+*.log
+*.exe
+*.app
